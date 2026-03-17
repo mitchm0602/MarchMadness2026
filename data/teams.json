@@ -1,0 +1,14 @@
+[
+  {"team":"Duke","conference":"ACC","wins":29,"losses":3,"sor":2,"sos":12,"ncsos":45,"qualityWins":10,"offense":121.1,"defense":91.2,"tempo":68.7},
+  {"team":"Houston","conference":"Big 12","wins":28,"losses":4,"sor":3,"sos":10,"ncsos":38,"qualityWins":9,"offense":118.6,"defense":88.4,"tempo":63.9},
+  {"team":"Tennessee","conference":"SEC","wins":25,"losses":7,"sor":8,"sos":6,"ncsos":22,"qualityWins":8,"offense":114.2,"defense":90.5,"tempo":67.2},
+  {"team":"Alabama","conference":"SEC","wins":24,"losses":8,"sor":12,"sos":4,"ncsos":9,"qualityWins":8,"offense":123.6,"defense":99.3,"tempo":74.8},
+  {"team":"Auburn","conference":"SEC","wins":26,"losses":6,"sor":5,"sos":8,"ncsos":30,"qualityWins":9,"offense":119.7,"defense":93.1,"tempo":70.1},
+  {"team":"Arizona","conference":"Big 12","wins":23,"losses":9,"sor":18,"sos":14,"ncsos":27,"qualityWins":7,"offense":116.1,"defense":96.9,"tempo":72.5},
+  {"team":"Kansas","conference":"Big 12","wins":22,"losses":10,"sor":20,"sos":5,"ncsos":14,"qualityWins":6,"offense":113.5,"defense":95.7,"tempo":68.1},
+  {"team":"Purdue","conference":"Big Ten","wins":24,"losses":8,"sor":11,"sos":16,"ncsos":51,"qualityWins":7,"offense":118.2,"defense":97.4,"tempo":66.2},
+  {"team":"UConn","conference":"Big East","wins":24,"losses":8,"sor":10,"sos":18,"ncsos":62,"qualityWins":7,"offense":117.4,"defense":94.2,"tempo":67.4},
+  {"team":"Marquette","conference":"Big East","wins":23,"losses":9,"sor":16,"sos":20,"ncsos":55,"qualityWins":6,"offense":114.8,"defense":95.8,"tempo":69.8},
+  {"team":"Gonzaga","conference":"WCC","wins":24,"losses":8,"sor":15,"sos":33,"ncsos":19,"qualityWins":6,"offense":121.8,"defense":98.6,"tempo":71.3},
+  {"team":"Saint Mary's","conference":"WCC","wins":25,"losses":7,"sor":17,"sos":39,"ncsos":48,"qualityWins":5,"offense":111.4,"defense":90.1,"tempo":61.7}
+]

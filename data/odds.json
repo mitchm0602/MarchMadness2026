@@ -1,0 +1,6 @@
+[
+  {"id":"game-001","homeTeam":"Houston","awayTeam":"Saint Mary's","spread":"Houston -7.5","total":133.5,"moneyline":"Houston -310 / Saint Mary's +250","gameTime":"2026-03-19T18:25:00-05:00","book":"Seed Data"},
+  {"id":"game-002","homeTeam":"Duke","awayTeam":"Marquette","spread":"Duke -5.5","total":148.5,"moneyline":"Duke -220 / Marquette +180","gameTime":"2026-03-20T20:40:00-05:00","book":"Seed Data"},
+  {"id":"game-003","homeTeam":"Tennessee","awayTeam":"Kansas","spread":"Tennessee -2.5","total":143.5,"moneyline":"Tennessee -135 / Kansas +115","gameTime":"2026-03-21T18:10:00-05:00","book":"Seed Data"},
+  {"id":"game-004","homeTeam":"Alabama","awayTeam":"Arizona","spread":"Alabama -1.5","total":164.5,"moneyline":"Alabama -125 / Arizona +105","gameTime":"2026-03-21T20:20:00-05:00","book":"Seed Data"}
+]
